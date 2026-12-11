@@ -1,0 +1,3 @@
+# This directory only: suites query uses the existing hotel guide.
+RewriteEngine On
+RewriteRule ^(?:index\.html)?$ https://salensia.com/servicios/hoteles/con-jacuzzi/cerca-de-mi-en-la-habitacion/ [R=301,L,NE]

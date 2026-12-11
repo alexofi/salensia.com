@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='utf-8'?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://salensia.com/servicios/hoteles/</loc>
+    <xhtml:link rel="alternate" hreflang="es-PE" href="https://salensia.com/servicios/hoteles/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://salensia.com/en/services/hotels/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://salensia.com/servicios/hoteles/" />
+  </url>
+  <url>
+    <loc>https://salensia.com/en/services/hotels/</loc>
+    <xhtml:link rel="alternate" hreflang="es-PE" href="https://salensia.com/servicios/hoteles/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://salensia.com/en/services/hotels/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://salensia.com/servicios/hoteles/" />
+  </url>
+  <url>
+    <loc>https://salensia.com/servicios/hoteles-con-spa/</loc>
+    <xhtml:link rel="alternate" hreflang="es-PE" href="https://salensia.com/servicios/hoteles-con-spa/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://salensia.com/en/services/hotels-with-spa/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://salensia.com/servicios/hoteles-con-spa/" />
+  </url>
+  <url>
+    <loc>https://salensia.com/en/services/hotels-with-spa/</loc>
+    <xhtml:link rel="alternate" hreflang="es-PE" href="https://salensia.com/servicios/hoteles-con-spa/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://salensia.com/en/services/hotels-with-spa/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://salensia.com/servicios/hoteles-con-spa/" />
+  </url>
+  <url>
+    <loc>https://salensia.com/servicios/hoteles-con-spa/urubamba/</loc>
+    <xhtml:link rel="alternate" hreflang="es-PE" href="https://salensia.com/servicios/hoteles-con-spa/urubamba/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://salensia.com/en/services/hotels-with-spa/urubamba/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://salensia.com/servicios/hoteles-con-spa/urubamba/" />
+  </url>
+  <url>
+    <loc>https://salensia.com/en/services/hotels-with-spa/urubamba/</loc>
+    <xhtml:link rel="alternate" hreflang="es-PE" href="https://salensia.com/servicios/hoteles-con-spa/urubamba/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://salensia.com/en/services/hotels-with-spa/urubamba/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://salensia.com/servicios/hoteles-con-spa/urubamba/" />
+  </url>
+  <url>
+    <loc>https://salensia.com/servicios/hoteles-con-spa/valle-sagrado/</loc>
+    <xhtml:link rel="alternate" hreflang="es-PE" href="https://salensia.com/servicios/hoteles-con-spa/valle-sagrado/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://salensia.com/en/services/hotels-with-spa/sacred-valley/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://salensia.com/servicios/hoteles-con-spa/valle-sagrado/" />
+  </url>
+  <url>
+    <loc>https://salensia.com/en/services/hotels-with-spa/sacred-valley/</loc>
+    <xhtml:link rel="alternate" hreflang="es-PE" href="https://salensia.com/servicios/hoteles-con-spa/valle-sagrado/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://salensia.com/en/services/hotels-with-spa/sacred-valley/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://salensia.com/servicios/hoteles-con-spa/valle-sagrado/" />
+  </url>
+</urlset>

@@ -1,0 +1,51 @@
+/* Mirador Inca: editorial lodging references, scoped to this integration. */
+.mi-card,.mi-card *,.mi-discover,.mi-discover *,.mi-category-feature,.mi-category-feature *{box-sizing:border-box}
+.mi-card{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.15fr);gap:0;overflow:hidden;background:#fff;border:1px solid #d6dfd2;border-radius:26px 9px 26px 9px;box-shadow:0 12px 35px #263d2a07;color:#293e30;text-align:left;margin:0}
+.mi-card__photo{display:block;position:relative;min-width:0;overflow:hidden;background:#e3e8db;align-self:stretch}
+.mi-card__photo img{display:block;width:100%;height:100%;max-height:340px;min-height:270px;object-fit:cover;object-position:50% 50%;margin:0;transition:transform .3s}
+.mi-card__photo:hover img{transform:scale(1.025)}
+.mi-card__body{padding:30px 32px;min-width:0;align-self:center}
+.mi-kicker{display:block;font:600 10px/1.5 system-ui,sans-serif;letter-spacing:1.6px;color:#7b6438;text-transform:uppercase;margin-bottom:11px}
+.mi-card h3,.mi-card h4{font:400 clamp(25px,2.8vw,32px)/1.16 Georgia,serif;letter-spacing:-.5px;color:#293e30;margin:0 0 9px}
+.mi-card .mi-location{font:600 11px/1.6 system-ui,sans-serif;letter-spacing:.1px;color:#56684e;margin:0 0 15px}
+.mi-card .mi-description{font:400 14px/1.75 system-ui,sans-serif;color:#566250;margin:0 0 14px;max-width:52ch}
+.mi-card .mi-facts{list-style:none;padding:0;margin:0 0 17px;display:flex;flex-wrap:wrap;gap:6px}
+.mi-card .mi-facts li{font:400 11px/1.5 system-ui,sans-serif;border:1px solid #dde4d7;border-radius:7px;background:#f6f8f1;padding:5px 8px;margin:0}
+.mi-card .mi-note{font:400 11px/1.6 system-ui,sans-serif;color:#67725f;margin:0 0 19px}
+.mi-card .mi-button{display:inline-flex;align-items:center;justify-content:space-between;gap:25px;min-height:44px;max-width:100%;padding:12px 17px;background:#294432;border:1px solid #294432;border-radius:10px 3px 10px 3px;color:#fff;text-decoration:none;font:600 12px/1.5 system-ui,sans-serif;transition:background .15s}
+.mi-card .mi-button:hover{background:#3e5940;color:#fff}
+.mi-card a:focus-visible,.mi-location-nav a:focus-visible,.mi-discover a:focus-visible{outline:3px solid #a58244;outline-offset:4px}
+.mi-home-feature{margin-top:25px}
+.mi-card--compact{grid-template-columns:230px minmax(0,1fr);max-width:850px;border-radius:20px 6px 20px 6px;box-shadow:none}
+.mi-card--compact .mi-card__photo img{min-height:0;max-height:245px;height:100%;aspect-ratio:4/3}
+.mi-card--compact .mi-card__body{padding:23px 28px}
+.mi-card--compact h3{font-size:28px}
+.mi-card--compact .mi-kicker{font-size:9px;margin-bottom:7px}
+.mi-card--compact .mi-location{margin-bottom:10px}
+.mi-card--compact .mi-description{font-size:13px;margin-bottom:14px}
+.mi-location-nav{display:flex;align-items:center;flex-wrap:wrap;gap:9px;padding:17px 0;font:500 12px/1.5 system-ui,sans-serif}
+.mi-location-nav>span{font-size:11px;color:#6a745e;margin-right:7px}
+.mi-location-nav>a{display:inline-flex;align-items:center;min-height:42px;padding:9px 14px;border:1px solid #d5dfd0;border-radius:10px 3px 10px 3px;background:#fafbf6;color:#304936;text-decoration:none}
+.mi-location-nav>a:hover{background:#eaf0e3;border-color:#a2b394}
+.mi-discover{padding-top:45px;padding-bottom:35px;border-top:1px solid #dce3d8}
+.mi-section-heading{max-width:770px;margin-bottom:19px}
+.mi-section-heading h2{font:400 clamp(27px,3.2vw,37px)/1.18 Georgia,serif;letter-spacing:-.5px;color:#293e30;margin:0 0 15px}
+.mi-section-heading>p{font:400 14px/1.8 system-ui,sans-serif;color:#59664f;margin:0}
+.mi-valley-label{display:block;margin-top:24px;font:500 12px/1.6 system-ui,sans-serif;letter-spacing:1px;color:#6c755e;text-transform:uppercase}
+.mi-town{padding-top:24px;scroll-margin-top:110px}
+.mi-town-heading{display:flex;gap:13px;align-items:center;margin-bottom:19px}
+.mi-town-heading>span{font:400 11px/1.5 system-ui,sans-serif;color:#8a7447;border-bottom:1px solid #bca97e;padding-bottom:4px}
+.mi-town-heading h3{font:400 27px/1.2 Georgia,serif;color:#293e30;margin:0}
+.mi-room-photos{display:grid;grid-template-columns:1fr 1fr;gap:13px;max-width:540px;margin:15px 0 0}
+.mi-room-photos img{display:block;width:100%;height:155px;object-fit:cover;border:1px solid #dedfd2;border-radius:13px 4px 13px 4px}
+.mi-source-link,.mi-other-town{font:400 12px/1.8 system-ui,sans-serif;color:#66735d;margin:12px 0 18px}
+.mi-source-link a,.mi-other-town a{color:#37563d;text-underline-offset:3px}
+.mi-existing-stay{margin:0 0 15px!important}
+.mi-category-feature{padding:35px 0 20px;background:#f4f6ed;border-block:1px solid #dce3d3;margin-bottom:22px}
+.mi-container{width:min(1120px,calc(100% - 48px));margin-inline:auto}
+.mi-category-feature .mi-card{max-width:1000px}
+#cusco-y-valle-sagrado,#valle-sagrado{scroll-margin-top:110px}
+@media(max-width:950px){.mi-card__body{padding:24px}.mi-card__photo img{max-height:340px}.mi-card--compact .mi-card__body{padding:21px 24px}.mi-card .mi-facts{gap:5px}.mi-room-photos img{height:145px}}
+@media(max-width:640px){.mi-card{grid-template-columns:minmax(0,1fr);border-radius:21px 6px 21px 6px}.mi-card__photo img{height:auto;min-height:0;max-height:225px;aspect-ratio:16/10}.mi-card__body{padding:23px}.mi-card--compact{grid-template-columns:110px minmax(0,1fr);border-radius:17px 5px 17px 5px}.mi-card--compact .mi-card__photo img{height:100%;max-height:260px;aspect-ratio:auto;object-position:47% 50%}.mi-card--compact .mi-card__body{padding:17px}.mi-card--compact h3{font-size:23px;letter-spacing:-.4px}.mi-card--compact .mi-location{font-size:10px;margin-bottom:9px}.mi-card--compact .mi-description{font-size:12px;line-height:1.6}.mi-card--compact .mi-kicker{display:none}.mi-card--compact .mi-button{font-size:11px;padding:10px 12px;gap:13px;min-height:44px}.mi-location-nav{gap:7px}.mi-location-nav>span{flex-basis:100%;margin-bottom:2px}.mi-location-nav>a{padding:8px 11px;font-size:11px}.mi-discover{padding-top:32px}.mi-room-photos{gap:10px}.mi-room-photos img{height:110px}.mi-valley-label{font-size:10px}.mi-category-feature{padding-block:30px 17px}.mi-town{padding-top:19px}}
+@media(max-width:640px){.mi-card--compact{grid-template-columns:minmax(0,1fr)}.mi-card--compact .mi-card__photo img{height:150px;max-height:150px;aspect-ratio:16/7;object-position:50% 55%}.mi-card--compact .mi-card__body{padding:19px 21px}.mi-card--compact h3{font-size:25px}.mi-card--compact .mi-description{max-width:48ch}}
+@media(prefers-reduced-motion:reduce){.mi-card__photo img{transition:none}.mi-card__photo:hover img{transform:none}}

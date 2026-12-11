@@ -1,0 +1,46 @@
+ # Salensia: rastreo e indexacion
+User-agent: *
+Disallow:
+
+Sitemap: https://salensia.com/sitemap.xml
+Sitemap: https://salensia.com/sitemap-alojamiento-bienestar.xml
+
+Sitemap: https://salensia.com/sitemap-restaurantes-guias-20261027.xml
+
+Sitemap: https://salensia.com/sitemap-restaurantes-campestres-20261027.xml
+
+Sitemap: https://salensia.com/sitemap-campestres-piscina-buffet-destinos-20261027.xml
+
+Sitemap: https://salensia.com/sitemap-restaurantes-buffet-20261028.xml
+
+Sitemap: https://salensia.com/sitemap-restaurantes-buffet-eventos-20261028.xml
+
+Sitemap: https://salensia.com/sitemap-restaurantes-buffet-comidas-20261028.xml
+
+Sitemap: https://salensia.com/sitemap-restaurantes-buffet-carnes-20261028.xml
+
+Sitemap: https://salensia.com/sitemap-restaurantes-buffet-cena-20261028.xml
+
+Sitemap: https://salensia.com/sitemap-restaurantes-buffet-chino-20261028.xml
+
+Sitemap: https://salensia.com/sitemap-restaurantes-buffet-cocinas-20261028.xml
+
+Sitemap: https://salensia.com/sitemap-restaurantes-buffet-cocinas-criollo-20261028.xml
+
+Sitemap: https://salensia.com/sitemap-restaurantes-buffet-cusco-desayuno-20261028.xml
+
+Sitemap: https://salensia.com/sitemap-restaurantes-buffet-hoteles-fiestas-marino-pastas-20261028.xml
+
+Sitemap: https://salensia.com/sitemap-restaurantes-buffet-sushi-20261028.xml
+
+Sitemap: https://salensia.com/sitemap-restaurantes-buffet-urubamba-valle-vegetariano-20261028.xml
+
+Sitemap: https://salensia.com/sitemap-restaurantes-piscina-spa-20261028.xml
+
+Sitemap: https://salensia.com/sitemap-restaurantes-cocina-peruana-20261028.xml
+
+Sitemap: https://salensia.com/sitemap-restaurantes-cocina-peruana-cusco-20261028.xml
+
+Sitemap: https://salensia.com/sitemap-restaurantes-cocina-china-20261110.xml
+
+Sitemap: https://salensia.com/sitemap-restaurantes-cocina-italiana-20261107.xml

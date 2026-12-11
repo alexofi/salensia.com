@@ -1,0 +1,44 @@
+/* Restaurant discovery: genuine destination links, no generated tag pages. */
+.rn-quicknav{display:flex;flex-wrap:wrap;gap:9px;margin-bottom:28px;padding-block:10px 22px;border-bottom:1px solid #e0dfd1}
+.rn-quicknav>a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 16px;background:#fffdf7;border:1px solid #d4d9ca;border-radius:25px;color:#355040;text-decoration:none;font:600 12px/1.5 Arial,sans-serif}
+.rn-quicknav>a:hover{background:#edf1e8}
+.rn-discover{padding-block:14px 29px}
+.rn-section-head{max-width:780px;margin-bottom:25px}
+.rn-section-head h2{font:400 clamp(29px,3vw,38px)/1.18 Georgia,serif;color:#243c32;margin:10px 0 14px;letter-spacing:-.7px}
+.rn-section-head p{font:15px/1.85 Arial,sans-serif;color:#586556;margin:0}
+.rn-area-grid{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:22px}
+.rn-location-card{display:flex;flex-direction:column;align-items:flex-start;padding:29px 30px;border:1px solid #d6ddcf;border-radius:23px 8px 23px 8px;background:#fffefa;min-width:0}
+.rn-location-card--valley{background:#eef1e7;border-color:#cfd8c6}
+.rn-place-type{font:700 10px/1.7 Arial,sans-serif;letter-spacing:2px;color:#8b6f32}
+.rn-location-card h3{font:400 31px/1.2 Georgia,serif;letter-spacing:-.5px;margin:13px 0 15px;color:#263b2e}
+.rn-location-card p{font:14px/1.85 Arial,sans-serif;color:#53634f;margin:0 0 18px;max-width:450px}
+.rn-location-link{display:inline-flex;align-items:center;gap:20px;min-height:44px;color:#31503c;font:600 13px/1.6 Arial,sans-serif;text-underline-offset:5px}
+.rn-town-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.rn-tag{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:44px;max-width:100%;padding:10px 16px;background:#fffdf7;border:1px solid #ccd7c4;border-radius:25px;color:#345139;font:12px/1.5 Arial,sans-serif;text-decoration:none;overflow-wrap:anywhere}
+.rn-tag:hover{background:#e6ecdf;border-color:#aaba9b}
+.rn-local-pool-links{display:flex;flex-wrap:wrap;gap:10px 23px;align-items:center;padding-top:21px;font:12px/1.7 Arial,sans-serif;color:#55634f}
+.rn-local-pool-links>span{font-weight:600}
+.rn-local-pool-links>a{display:inline-flex;align-items:center;min-height:44px;text-underline-offset:4px}
+.rn-experiences{padding:27px 0 30px;border-block:1px solid #dedfcf;margin-bottom:30px}
+.rn-experience-heading h2{font:400 29px/1.25 Georgia,serif;margin:9px 0 20px;color:#243c32}
+.rn-experience-tags{display:flex;flex-wrap:wrap;gap:9px}
+.rn-experience-note{font:12px/1.8 Arial,sans-serif;color:#66705e;max-width:850px;margin:18px 0 0}
+.rn-business-tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:16px}
+.rn-business-tags .rn-tag{font-size:11px;min-height:40px;padding:8px 12px;background:#f2f0e5;border-color:#dfd6bf}
+.rn-quicknav a:focus-visible,.rn-discover a:focus-visible,.rn-experiences a:focus-visible,.rn-business-tags a:focus-visible{outline:3px solid #8e7236;outline-offset:4px}
+.rn-regional-selection{padding-block:5px 25px}
+.rn-region{padding-top:25px;margin-top:22px;border-top:1px solid #d9dfcf}
+.rn-region-heading{display:flex;align-items:center;gap:19px;margin-bottom:25px}
+.rn-region-heading>span{font:italic 27px Georgia,serif;color:#a18a54}
+.rn-region-heading>h2{font:400 clamp(29px,3vw,37px)/1.2 Georgia,serif;letter-spacing:-.6px;color:#243c32;margin:0}
+.rn-city-card{max-width:740px}
+.rn-town{margin-top:28px;padding:27px;background:#f3f2e9;border:1px solid #dddfce;border-radius:20px}
+.rn-town>h3{font:400 28px/1.2 Georgia,serif;color:#3b5039;margin:0 0 22px}
+.rn-local-reference{max-width:820px}
+.rn-local-reference .restaurant-guide-card{background:#fffefa}
+.rn-local-reference .restaurant-guide-card h4,.rn-nested-listing h4{font:400 28px/1.2 Georgia,serif;letter-spacing:-.5px;color:#263327;margin:18px 0 13px}
+.rn-nested-listing{margin-top:0!important;margin-bottom:22px!important}
+.rn-nested-listing h4{margin:9px 0 12px!important;font-size:31px}
+.rn-local-reference .restaurant-guide-card>a{margin-top:16px}
+.rn-region,.rn-town,#por-ubicacion,#por-experiencia,#guias,#cv-listing-title{scroll-margin-top:110px}
+@media(max-width:760px){.rn-area-grid{grid-template-columns:minmax(0,1fr);gap:15px}.rn-location-card{padding:25px}.rn-location-card h3{font-size:29px}.rn-section-head h2{font-size:32px}.rn-discover{padding-top:8px}.rn-quicknav{gap:8px;margin-bottom:21px;padding-bottom:18px}.rn-quicknav>a{font-size:11px;padding:10px 14px}.rn-experiences{padding-top:24px}.rn-experience-tags{gap:8px}.rn-tag{font-size:12px;padding:10px 14px}.rn-experience-heading h2{font-size:29px}.rn-business-tags .rn-tag{font-size:11px;padding:8px 11px}.rn-town{padding:18px;margin-top:23px}.rn-town>h3{font-size:27px}.rn-region-heading{align-items:flex-start;gap:14px}.rn-region-heading>h2{font-size:31px}.rn-local-reference .restaurant-guide-card h4,.rn-nested-listing h4{font-size:27px}.rn-local-pool-links{display:block}.rn-local-pool-links>span{display:block;margin-bottom:3px}.rn-local-pool-links>a{margin-right:17px}.rn-regional-selection{padding-top:3px}.rn-nested-listing .cv-listing-card__body{padding-inline:18px}}

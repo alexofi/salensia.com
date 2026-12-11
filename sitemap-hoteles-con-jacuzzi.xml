@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://salensia.com/servicios/hoteles/con-jacuzzi/</loc>
+    <xhtml:link rel="alternate" hreflang="es-PE" href="https://salensia.com/servicios/hoteles/con-jacuzzi/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://salensia.com/en/services/hotels/with-hot-tubs/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://salensia.com/servicios/hoteles/con-jacuzzi/" />
+  </url>
+  <url>
+    <loc>https://salensia.com/en/services/hotels/with-hot-tubs/</loc>
+    <xhtml:link rel="alternate" hreflang="es-PE" href="https://salensia.com/servicios/hoteles/con-jacuzzi/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://salensia.com/en/services/hotels/with-hot-tubs/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://salensia.com/servicios/hoteles/con-jacuzzi/" />
+  </url>
+  <url>
+    <loc>https://salensia.com/servicios/hoteles/con-jacuzzi/urubamba/</loc>
+    <xhtml:link rel="alternate" hreflang="es-PE" href="https://salensia.com/servicios/hoteles/con-jacuzzi/urubamba/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://salensia.com/en/services/hotels/with-hot-tubs/urubamba/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://salensia.com/servicios/hoteles/con-jacuzzi/urubamba/" />
+  </url>
+  <url>
+    <loc>https://salensia.com/en/services/hotels/with-hot-tubs/urubamba/</loc>
+    <xhtml:link rel="alternate" hreflang="es-PE" href="https://salensia.com/servicios/hoteles/con-jacuzzi/urubamba/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://salensia.com/en/services/hotels/with-hot-tubs/urubamba/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://salensia.com/servicios/hoteles/con-jacuzzi/urubamba/" />
+  </url>
+  <url>
+    <loc>https://salensia.com/servicios/hoteles/con-jacuzzi/valle-sagrado/</loc>
+    <xhtml:link rel="alternate" hreflang="es-PE" href="https://salensia.com/servicios/hoteles/con-jacuzzi/valle-sagrado/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://salensia.com/en/services/hotels/with-hot-tubs/sacred-valley/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://salensia.com/servicios/hoteles/con-jacuzzi/valle-sagrado/" />
+  </url>
+  <url>
+    <loc>https://salensia.com/en/services/hotels/with-hot-tubs/sacred-valley/</loc>
+    <xhtml:link rel="alternate" hreflang="es-PE" href="https://salensia.com/servicios/hoteles/con-jacuzzi/valle-sagrado/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://salensia.com/en/services/hotels/with-hot-tubs/sacred-valley/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://salensia.com/servicios/hoteles/con-jacuzzi/valle-sagrado/" />
+  </url>
+</urlset>

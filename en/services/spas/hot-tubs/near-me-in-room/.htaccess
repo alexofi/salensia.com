@@ -1,0 +1,3 @@
+# This directory only: suites query uses the existing hotel guide.
+RewriteEngine On
+RewriteRule ^(?:index\.html)?$ https://salensia.com/en/services/hotels/with-hot-tubs/near-me-in-room/ [R=301,L,NE]

@@ -1,0 +1,171 @@
+{
+  "source_images": 25,
+  "responsive_webp_files": 50,
+  "original_bytes": 6451882,
+  "webp_bytes": 6451882,
+  "delivery": {
+    "formats": [
+      "WebP"
+    ],
+    "nominal_widths": [
+      640,
+      1280
+    ],
+    "lazy_loading": true,
+    "declared_dimensions": true,
+    "responsive_srcset": true,
+    "hero_fetchpriority": "high"
+  },
+  "images": [
+    {
+      "source": "bano-del-spa-unu-samay-wellness-urubamba.jpg.png",
+      "slug": "bano-spa-unu-samay",
+      "alt_es": "Baño del spa de Unu Samay en Urubamba",
+      "alt_en": "Bathroom at Unu Samay spa in Urubamba"
+    },
+    {
+      "source": "bano-de-la-casa-de-campo-unu-samay-urubamba.jpg.png",
+      "slug": "bano-casa-campo-unu-samay",
+      "alt_es": "Baño compartido de la casa de campo Unu Samay",
+      "alt_en": "Shared bathroom at Unu Samay country house"
+    },
+    {
+      "source": "piscina-de-la-casa-de-campo-unu-samay-urubamba.jpg.png",
+      "slug": "piscina-casa-campo-unu-samay",
+      "alt_es": "Piscina cubierta de la casa de campo Unu Samay en Urubamba",
+      "alt_en": "Covered pool at Unu Samay country house in Urubamba"
+    },
+    {
+      "source": "jacuzzi-del-spa-unu-samay-wellness-urubamba.jpg.png",
+      "slug": "jacuzzi-spa-unu-samay",
+      "alt_es": "Jacuzzi caliente del spa Unu Samay en Urubamba",
+      "alt_en": "Hot tub at Unu Samay spa in Urubamba"
+    },
+    {
+      "source": "salon-de-la-casa-de-campo-unu-samay-urubamba.jpg.png",
+      "slug": "salon-casa-campo-unu-samay",
+      "alt_es": "Salón rústico de la casa de campo Unu Samay",
+      "alt_en": "Rustic lounge at Unu Samay country house"
+    },
+    {
+      "source": "salon-rustico-unu-samay-urubamba-chicon.jpg.png",
+      "slug": "salon-rustico-unu-samay-chicon",
+      "alt_es": "Salón rústico con vista a Chicón en Unu Samay",
+      "alt_en": "Rustic lounge with a view of Chicón at Unu Samay"
+    },
+    {
+      "source": "bano-del-spa-en-urubamba-chicon-unu-samay.jpg.png",
+      "slug": "bano-spa-urubamba-chicon",
+      "alt_es": "Baño del spa Unu Samay en Chicón, Urubamba",
+      "alt_en": "Bathroom at Unu Samay spa in Chicón, Urubamba"
+    },
+    {
+      "source": "bano-casa-de-campo-valle-sagrado-unu-samay.jpg.png",
+      "slug": "bano-casa-campo-valle-sagrado",
+      "alt_es": "Baño compartido de Unu Samay en el Valle Sagrado",
+      "alt_en": "Shared bathroom at Unu Samay in the Sacred Valley"
+    },
+    {
+      "source": "escaleras-de-la-casa-de-campo-unu-samay-urubamba.jpg.png",
+      "slug": "escaleras-casa-campo-unu-samay",
+      "alt_es": "Escaleras de madera de la casa de campo Unu Samay",
+      "alt_en": "Wooden stairs at Unu Samay country house"
+    },
+    {
+      "source": "sauna-a-vapor-caliente-unu-samay-spa-urubamba.jpg.jpg",
+      "slug": "sauna-vapor-pareja-unu-samay",
+      "alt_es": "Pareja junto al sauna a vapor de Unu Samay",
+      "alt_en": "Couple by the steam sauna at Unu Samay"
+    },
+    {
+      "source": "salon-del-spa-unu-samay-wellness-urubamba.jpg.jpg",
+      "slug": "salon-spa-unu-samay",
+      "alt_es": "Salón de descanso del spa Unu Samay",
+      "alt_en": "Relaxation lounge at Unu Samay spa"
+    },
+    {
+      "source": "casa-de-campo-en-urubamba-cusco-unu-samay.jpg.jpg",
+      "slug": "casa-campo-urubamba-unu-samay",
+      "alt_es": "Casa de campo Unu Samay en Urubamba, Cusco",
+      "alt_en": "Unu Samay country house in Urubamba, Cusco"
+    },
+    {
+      "source": "areas-verdes-del-spa-unu-samay-urubamba.jpg.jpg",
+      "slug": "areas-verdes-unu-samay",
+      "alt_es": "Visitantes alrededor de la fogata en las áreas verdes de Unu Samay",
+      "alt_en": "Guests around the fire pit in the gardens at Unu Samay"
+    },
+    {
+      "source": "piscina-casa-de-campo-con-spa-urubamba-chicon.jpg.jpg",
+      "slug": "piscina-familiar-unu-samay",
+      "alt_es": "Familia disfrutando la piscina de Unu Samay en Chicón",
+      "alt_en": "Family enjoying the pool at Unu Samay in Chicón"
+    },
+    {
+      "source": "habitacion-de-la-casa-de-campo-unu-samay-urubamba.jpg.jpeg",
+      "slug": "habitacion-casa-campo-unu-samay",
+      "alt_es": "Habitación matrimonial de la casa de campo Unu Samay",
+      "alt_en": "Double room at Unu Samay country house"
+    },
+    {
+      "source": "habitacion-unu-samay-urubamba-chicon.jpg.jpeg",
+      "slug": "habitacion-unu-samay-chicon",
+      "alt_es": "Habitación matrimonial de Unu Samay en Chicón",
+      "alt_en": "Double room at Unu Samay in Chicón"
+    },
+    {
+      "source": "habitacion-casa-de-campo-urubamba-cusco.jpg.jpeg",
+      "slug": "habitacion-casa-campo-urubamba",
+      "alt_es": "Habitación de la casa de campo en Urubamba",
+      "alt_en": "Country house room in Urubamba"
+    },
+    {
+      "source": "habitacion-unu-samay-valle-sagrado-de-urubamba.jpg.jpeg",
+      "slug": "habitacion-unu-samay-valle-sagrado",
+      "alt_es": "Habitación de Unu Samay en el Valle Sagrado",
+      "alt_en": "Unu Samay room in the Sacred Valley"
+    },
+    {
+      "source": "1. salon-del-buho-unu-samay-valle-sagrado-de-los-incas.jpg.jpeg",
+      "slug": "salon-buho-unu-samay",
+      "alt_es": "Salón del Búho con vista a las montañas del Valle Sagrado",
+      "alt_en": "Salón del Búho with Sacred Valley mountain views"
+    },
+    {
+      "source": "adornos-rusticos-unu-samay-urubamba.jpg.jpeg",
+      "slug": "adorno-buho-unu-samay",
+      "alt_es": "Adorno rústico de búho en Unu Samay",
+      "alt_en": "Rustic owl ornament at Unu Samay"
+    },
+    {
+      "source": "decoracion-de-la-casa-de-campo-unu-samay.jpg.jpeg",
+      "slug": "decoracion-andina-unu-samay",
+      "alt_es": "Decoración artesanal andina en la casa de campo Unu Samay",
+      "alt_en": "Andean artisan decor at Unu Samay country house"
+    },
+    {
+      "source": "sauna-a-vapor-del-spa-unu-samay-urubamba-chicon.jpg.jpeg",
+      "slug": "sauna-vapor-unu-samay",
+      "alt_es": "Entrada del sauna a vapor de Unu Samay",
+      "alt_en": "Entrance to the steam sauna at Unu Samay"
+    },
+    {
+      "source": "piscina-del-spa-unu-samay-wellness-urubamba.jpg.jpeg",
+      "slug": "piscina-spa-unu-samay",
+      "alt_es": "Piscina del spa Unu Samay Wellness en Urubamba",
+      "alt_en": "Pool at Unu Samay Wellness spa in Urubamba"
+    },
+    {
+      "source": "casa-de-campo-con-piscina-urubamba-unu-samay.jpg.jpeg",
+      "slug": "casa-campo-piscina-unu-samay",
+      "alt_es": "Casa de campo con piscina Unu Samay en Urubamba",
+      "alt_en": "Unu Samay country house with pool in Urubamba"
+    },
+    {
+      "source": "casa-de-campo-con-spa-valle-sagrado-de-los-incas.jpg.jpeg",
+      "slug": "casa-campo-spa-valle-sagrado",
+      "alt_es": "Fachada de la casa de campo y spa Unu Samay en el Valle Sagrado",
+      "alt_en": "Facade of Unu Samay country house and spa in the Sacred Valley"
+    }
+  ]
+}

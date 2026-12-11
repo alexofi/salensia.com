@@ -1,0 +1,3 @@
+# This directory only: use the existing matching guide.
+RewriteEngine On
+RewriteRule ^(?:index\.html)?$ https://salensia.com/servicios/hoteles/con-jacuzzi/en-la-habitacion/ [R=301,L,NE]

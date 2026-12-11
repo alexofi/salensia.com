@@ -1,0 +1,60 @@
+/* One isolated header: identical wordmark and navigation across the directory. */
+#salensia-site-header,#salensia-site-header *{box-sizing:border-box}
+#salensia-site-header{position:sticky;top:0;z-index:1000;width:100%;margin:0;padding:0;border:0;border-bottom:1px solid #dce3db;background:#fff;color:#24352f;font:400 16px/1.3 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;text-align:left;isolation:isolate}
+#salensia-site-header .sl-inner{position:relative;display:flex;align-items:center;justify-content:space-between;gap:24px;width:min(1180px,calc(100% - 48px));min-height:78px;margin:0 auto;padding:0}
+#salensia-site-header a{color:#24352f;text-decoration:none;box-shadow:none;background:none;border:0}
+#salensia-site-header .sl-brand{display:inline-block;flex:0 0 auto;margin:0;padding:0;font:400 32px/1 Georgia,"Times New Roman",serif;letter-spacing:-1px;white-space:nowrap}
+#salensia-site-header .sl-brand span{color:#8a6f3e;font:inherit;letter-spacing:inherit}
+#salensia-site-header .sl-brand small{display:block;margin:8px 0 0;padding:0;color:#55635b;font:650 9px/1.3 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;letter-spacing:1.8px}
+#salensia-site-header .sl-nav{display:flex;align-items:center;gap:22px;position:static;margin:0;padding:0;border:0;box-shadow:none;font:650 13px/1.35 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;letter-spacing:normal}
+#salensia-site-header .sl-link{display:inline-flex;align-items:center;justify-content:flex-start;min-height:44px;margin:0;padding:0;border-radius:0;font:inherit;white-space:nowrap}
+#salensia-site-header .sl-link:hover{color:#536c5a;text-decoration:underline;text-underline-offset:7px}
+#salensia-site-header .sl-link[aria-current="page"]{text-decoration:underline;text-underline-offset:7px;text-decoration-color:#8a6f3e}
+#salensia-site-header .sl-language{min-width:38px;justify-content:center;border:1px solid #dce3db}
+#salensia-site-header .sl-cta{padding:8px 12px;border:1px solid #536c5a}
+#salensia-site-header .sl-menu{display:none;align-items:center;justify-content:center;min-height:44px;margin:0;padding:8px 14px;border:1px solid #dce3db;border-radius:0;background:#fff;color:#24352f;font:650 14px/1.35 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;cursor:pointer;letter-spacing:normal}
+#salensia-site-header a:focus-visible,#salensia-site-header button:focus-visible{outline:3px solid #8a6f3e;outline-offset:4px}
+.salensia-with-shared-nav{scroll-padding-top:95px}
+@media(max-width:1180px){#salensia-site-header .sl-nav{gap:15px;font-size:12px}}
+@media(max-width:1080px){
+ #salensia-site-header .sl-inner{position:static}
+ #salensia-site-header .sl-menu{display:inline-flex}
+ #salensia-site-header .sl-nav{display:none;position:absolute;left:0;right:0;top:100%;width:auto;padding:14px 24px 22px;flex-direction:column;align-items:stretch;gap:5px;background:#fff;border-bottom:1px solid #dce3db;box-shadow:0 15px 24px #24352f12;font-size:14px;max-height:calc(100vh - 78px);max-height:calc(100dvh - 78px);overflow-y:auto}
+ #salensia-site-header .sl-nav.is-open{display:flex}
+ #salensia-site-header .sl-link{padding:9px 8px;white-space:normal}
+ #salensia-site-header .sl-language{align-self:flex-start;min-width:48px}
+ #salensia-site-header .sl-cta{justify-content:center;margin-top:5px}
+}
+@media(max-width:680px){
+ #salensia-site-header .sl-inner{width:calc(100% - 32px);min-height:68px;gap:16px}
+ #salensia-site-header .sl-brand{font-size:29px}
+ #salensia-site-header .sl-brand small{font-size:8px}
+ #salensia-site-header .sl-nav{padding-inline:16px;max-height:calc(100vh - 68px);max-height:calc(100dvh - 68px)}
+ .salensia-with-shared-nav{scroll-padding-top:80px}
+}
+@media(prefers-reduced-motion:reduce){.salensia-with-shared-nav{scroll-behavior:auto}}
+
+/* Local business navigation under the shared Salensia header. */
+#salensia-microsite-header,#salensia-microsite-header *{box-sizing:border-box}
+#salensia-microsite-header{position:relative;z-index:90;margin:0;padding:0;background:#f8f5ed;border:0;border-bottom:1px solid #e2ddcf;color:#292d26;font:400 14px/1.5 Arial,Helvetica,sans-serif}
+#salensia-microsite-header .ms-inner{display:flex;align-items:center;gap:25px;width:min(1180px,calc(100% - 48px));min-height:96px;margin:0 auto;padding:16px 0}
+#salensia-microsite-header a{color:inherit;text-decoration:none;background:none;box-shadow:none;border:0}
+#salensia-microsite-header .ms-brand{display:flex;align-items:center;gap:11px;flex:0 0 auto;margin:0;padding:0;max-width:245px;text-align:left}
+#salensia-microsite-header .ms-brand .brand-mark{display:grid;place-items:center;flex:none;width:36px;height:36px;font:400 22px/1 Georgia,serif;border:1px solid #a18a59;border-radius:50%;color:#80672e;background:#f1e9d8}
+#salensia-microsite-header .ms-brand strong{display:block;font:400 25px/1.1 Georgia,'Times New Roman',serif;letter-spacing:-.6px;color:#2b3326}
+#salensia-microsite-header .ms-brand small{display:block;margin-top:7px;font:600 8px/1.4 Arial,sans-serif;letter-spacing:1.9px;text-transform:uppercase;color:#887243;white-space:nowrap}
+#salensia-microsite-header .ms-nav{display:flex;align-items:center;justify-content:flex-end;flex:1 1 auto;min-width:0;max-width:100%;gap:17px;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:thin;scrollbar-color:#c9bfa5 transparent;padding:3px 2px 6px;margin:0;border:0;position:static;background:none;box-shadow:none;white-space:nowrap}
+#salensia-microsite-header .ms-nav a{display:inline-flex;align-items:center;flex:none;position:relative;min-height:40px;margin:0;padding:4px 0;font:500 11px/1.4 Arial,sans-serif;letter-spacing:0;border-bottom:1px solid transparent}
+#salensia-microsite-header .ms-nav a:hover{border-bottom-color:#b99a53}
+#salensia-microsite-header .ms-nav a.is-active{border-bottom-color:#a17c31;color:#71602f;font-weight:600}
+#salensia-microsite-header .ms-book{display:inline-flex;align-items:center;justify-content:center;gap:14px;flex:0 0 auto;min-height:43px;padding:11px 17px;background:#283629;color:#fff;border:1px solid #283629;border-radius:25px;font:600 11px/1.5 Arial,sans-serif;white-space:nowrap}
+#salensia-microsite-header .ms-book:hover{background:#43553f}
+#salensia-microsite-header a:focus-visible{outline:3px solid #9a752c;outline-offset:4px}
+/* Avoid an existing Ilumina service-grid overflow at tablet widths. */
+.salensia-with-shared-nav .home-service-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.salensia-with-shared-nav .home-service-grid .service-card{min-width:0}
+@media(max-width:980px){.salensia-with-shared-nav .home-service-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.salensia-with-shared-nav .home-service-grid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:1180px){#salensia-microsite-header .ms-inner{gap:20px}#salensia-microsite-header .ms-nav{gap:14px}#salensia-microsite-header .ms-book{display:none}}
+@media(max-width:1050px){#salensia-microsite-header .ms-inner{flex-wrap:wrap;gap:13px;padding-top:18px;padding-bottom:7px;min-height:0}#salensia-microsite-header .ms-nav{order:2;flex-basis:100%;width:100%;justify-content:flex-start;gap:24px}#salensia-microsite-header .ms-brand strong{font-size:24px}#salensia-microsite-header .ms-nav a{font-size:12px}}
+@media(max-width:680px){#salensia-microsite-header .ms-inner{width:calc(100% - 32px);padding-top:18px;gap:12px}#salensia-microsite-header .ms-brand strong{font-size:23px}#salensia-microsite-header .ms-brand small{font-size:7px;letter-spacing:1.6px}#salensia-microsite-header .ms-brand .brand-mark{width:32px;height:32px;font-size:20px}#salensia-microsite-header .ms-nav{gap:23px;padding-bottom:7px}#salensia-microsite-header .ms-nav a{font-size:11px;min-height:36px}}

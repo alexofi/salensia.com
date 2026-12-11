@@ -1,0 +1,13 @@
+.cg-directory { box-sizing:border-box; display:block; width:min(100% - 32px,1050px); margin:30px auto 40px; color:#282c24; font:400 16px/1.52 system-ui,sans-serif; }
+.cg-directory .cg-directory-inner { box-sizing:border-box; display:grid; grid-template-columns:minmax(140px,200px) minmax(0,1fr); align-items:center; gap:clamp(14px,3vw,28px); padding:16px; border:1px solid #d9d0c2; border-radius:20px; background:#f8f5ee; }
+.cg-directory .cg-directory-photo { display:block; max-width:100%; width:100%; height:auto; max-height:157px; object-fit:cover; aspect-ratio:1.43; border-radius:14px 14px 14px 5px; }
+.cg-directory .cg-directory-label { color:#79402b; font-size:.75rem; font-weight:700; letter-spacing:.065em; text-transform:uppercase; }
+.cg-directory .cg-directory-name { display:block; margin:2px 0 3px; color:#282c24; font:600 clamp(1.2rem,3vw,1.65rem)/1.2 system-ui,sans-serif; }
+.cg-directory .cg-directory-copy { margin:0; max-width:69ch; color:#43503e; font:inherit; }
+.cg-directory .cg-directory-link { display:inline-flex; margin-top:8px; color:#294728; padding:4px 0; font-size:.93rem; font-weight:700; text-decoration:underline; text-underline-offset:3px; }
+.cg-directory .cg-directory-link:hover { color:#79402b; }
+@media(max-width:540px) {
+  .cg-directory { width:min(100% - 24px,390px); margin:22px auto 30px; }
+  .cg-directory .cg-directory-inner { grid-template-columns:minmax(0,1fr); gap:10px; padding:12px; }
+  .cg-directory .cg-directory-photo { aspect-ratio:2.22; max-height:148px; }
+}

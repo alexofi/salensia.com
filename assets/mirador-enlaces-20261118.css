@@ -1,0 +1,11 @@
+
+.mir-directory{box-sizing:border-box;max-width:1060px;width:calc(100% - 32px);margin:30px auto;color:#2d332e;font:400 16px/1.55 system-ui,sans-serif}
+.mir-directory *{box-sizing:border-box}
+.mir-directory .mir-inner{display:grid;grid-template-columns:190px minmax(0,1fr);align-items:center;gap:24px;padding:18px;border:1px solid #dbd4c7;border-radius:20px;background:#f6f3eb}
+.mir-directory .mir-photo{display:block;width:100%;height:auto;aspect-ratio:1.45;max-height:150px;object-fit:cover;border-radius:14px 14px 14px 5px}
+.mir-directory .mir-label{display:block;margin:0 0 4px;color:#725339;font-size:.74rem;font-weight:700;letter-spacing:.055em;text-transform:uppercase}
+.mir-directory .mir-title{margin:0 0 6px;font:600 clamp(1.15rem,3vw,1.6rem)/1.2 system-ui,sans-serif;color:#2d332e}
+.mir-directory .mir-copy{margin:0 0 7px;font:inherit;max-width:72ch;color:#4b554b}
+.mir-directory .mir-link{display:inline-block;padding:6px 0;font-weight:700;font-size:.93rem;text-decoration:underline;text-underline-offset:4px;color:#344e37}
+.mir-directory .mir-link:hover{color:#8a5833}
+@media(max-width:560px){.mir-directory{width:calc(100% - 24px);margin:22px auto}.mir-directory .mir-inner{grid-template-columns:1fr;gap:11px;padding:13px}.mir-directory .mir-photo{max-height:145px;aspect-ratio:2.25}}

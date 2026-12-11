@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://salensia.com/servicios/restaurantes/con-piscina/</loc>
+    <lastmod>2026-10-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-PE" href="https://salensia.com/servicios/restaurantes/con-piscina/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://salensia.com/en/services/restaurants/with-pools/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://salensia.com/servicios/restaurantes/con-piscina/" />
+  </url>
+  <url>
+    <loc>https://salensia.com/servicios/restaurantes/con-spa/</loc>
+    <lastmod>2026-10-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-PE" href="https://salensia.com/servicios/restaurantes/con-spa/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://salensia.com/en/services/restaurants/with-spa/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://salensia.com/servicios/restaurantes/con-spa/" />
+  </url>
+  <url>
+    <loc>https://salensia.com/en/services/restaurants/with-pools/</loc>
+    <lastmod>2026-10-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-PE" href="https://salensia.com/servicios/restaurantes/con-piscina/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://salensia.com/en/services/restaurants/with-pools/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://salensia.com/servicios/restaurantes/con-piscina/" />
+  </url>
+  <url>
+    <loc>https://salensia.com/en/services/restaurants/with-spa/</loc>
+    <lastmod>2026-10-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-PE" href="https://salensia.com/servicios/restaurantes/con-spa/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://salensia.com/en/services/restaurants/with-spa/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://salensia.com/servicios/restaurantes/con-spa/" />
+  </url>
+</urlset>
