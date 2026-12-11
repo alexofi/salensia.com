@@ -1,3 +1,0 @@
-# This directory only: use the existing equivalent sauna guide.
-RewriteEngine On
-RewriteRule ^(?:index\.html)?$ https://salensia.com/servicios/spas/saunas/con-jacuzzi/ [R=301,L,NE]

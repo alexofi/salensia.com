@@ -1,3 +1,0 @@
-# This directory only: equipped suites use the accommodation guide.
-RewriteEngine On
-RewriteRule ^(?:index\.html)?$ https://salensia.com/en/services/hotels/with-saunas-and-hot-tubs/in-room/ [R=301,L,NE]

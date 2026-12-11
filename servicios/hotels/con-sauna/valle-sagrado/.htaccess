@@ -1,3 +1,0 @@
-# Repair the Spanish hotels path in this directory only.
-RewriteEngine On
-RewriteRule ^(?:index\.html)?$ https://salensia.com/servicios/hoteles/con-sauna/valle-sagrado/ [R=301,L,NE]
